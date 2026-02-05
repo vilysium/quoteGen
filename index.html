@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <script src="script.js"></script>
+    <style>
+        body {
+            background-color: rgb(230, 230, 250);
+        }
+
+        .container {
+            display: grid;
+            grid-template-areas:
+                "photo1 header photo2"
+                "photo1 content photo2"
+                "photo1 button photo2";
+            grid-template-columns: auto 60% auto;
+            grid-template-rows: auto auto auto;
+            gap: 3px;
+            padding: 50px;
+        }
+
+        .container div {
+            padding: 10px;
+        }
+
+        .container div.photo1 {
+            grid-area: photo1;
+            position: relative;
+        }
+
+        .image {
+            animation: spin 4s linear infinite;
+        }
+
+        @keyframes spin {
+            100% {
+                -webkit-transform: rotate(360deg);
+                transform: rotate(360deg);
+            }
+        }
+
+        .container div.photo2 {
+            grid-area: photo2;
+            position: relative;
+        }
+
+        #image1 {
+            position: absolute;
+            right: 0;
+        }
+
+        #image2 {
+            position: absolute;
+            left: 0;
+        }
+
+        .container div.header {
+            grid-area: header;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container div.header div.title {
+            text-align: center;
+            position: relative;
+            width: auto;
+            display: inline-block;
+        }
+
+        .container div.header div.title div.name {
+            text-align: center;
+            font-family: 'Brush Script MT', cursive;
+            position: absolute;
+            top: 0;
+            left: -100px;
+            background: transparent;
+        }
+
+        .container div.header div.name h2 {
+            rotate: -30deg;
+            width: auto;
+            display: inline-block;
+            background: linear-gradient(to left, #f00, #ff2b00, #f50, #ff8000, #fa0, #ffd500, #d4ff00, #80ff00, #5f0, #2bff00, #0f0, #00ff2a, #0f5, #00ff80, #0fa, #0ff, #00d5ff, #0af, #0080ff, #05f, #002aff, #00f, #2b00ff, #50f, #8000ff, #a0f, #d400ff, #f0f, #ff00d4, #f0a, #ff0080, #f05, #ff002b, #f00);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: rainbow-move-left-right 5s linear infinite alternate;
+        }
+
+        @keyframes rainbow-move-left-right {
+            0% {
+                background-position: 0 0
+            }
+
+            100% {
+                background-position: -500px 0
+            }
+        }
+
+        .bounce {
+            animation: bounce 1s linear infinite;
+            width: auto;
+            display: inline-block;
+            background: transparent;
+        }
+
+        @keyframes bounce {
+            0% {
+                -webkit-transform: scale(1.0);
+                transform: scale(1.0);
+            }
+
+            50% {
+                -webkit-transform: scale(1.5);
+                transform: scale(1.5);
+            }
+
+            100% {
+                -webkit-transform: scale(1.0);
+                transform: scale(1.0);
+            }
+
+        }
+
+        .container div.content {
+            grid-area: content;
+            text-align: center;
+            font-family: 'Courier New', monospace;
+            border: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 150px;
+        }
+
+        .container div.button {
+            grid-area: button;
+            text-align: center;
+        }
+
+        #but {
+            box-shadow: inset 0px 1px 0px 0px #efdcfb;
+            background: linear-gradient(to bottom, #dfbdfa 5%, #bc80ea 100%);
+            background-color: #dfbdfa;
+            border-radius: 6px;
+            border: 1px solid #c584f3;
+            display: inline-block;
+            cursor: pointer;
+            color: #ffffff;
+            font-family: Arial;
+            font-size: 15px;
+            font-weight: bold;
+            padding: 6px 24px;
+            text-decoration: none;
+            text-shadow: 0px 1px 0px #9752cc;
+        }
+
+        #but:hover {
+            background: linear-gradient(to bottom, #bc80ea 5%, #dfbdfa 100%);
+            background-color: #bc80ea;
+        }
+
+        #but:active {
+            position: relative;
+            top: 1px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="photo1">
+            <img class="image" id="image1" src="img/billie_new.jpg">
+        </div>
+        <div class="photo2">
+            <img class="image" id="image2" src="img/billie_2.jpg" height="220" width="289">
+        </div>
+        <div class="header">
+            <div class="title">
+                <h1>Quote of the day</h1>
+                <div class="name">
+                    <div class="bounce">
+                        <h2>Billie J Pritch</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="content">
+            <p id="quote"></p>
+        </div>
+        <div class="button">
+            <button id="but" onclick="randomizeQuote()">Gimme another one!</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
