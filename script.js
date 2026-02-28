@@ -1,87 +1,141 @@
-const data = `2026-01-02 00:00:00;Guys i fuckin lived. Tracy from the studio is kinda dead but im not so thats all that matters
-2026-01-02 00:00:00;Sounds like excuses to me. Can’t you just like, get good?
-2026-01-02 00:00:00;Extorting men. Respect that, carry on
-2026-01-02 00:00:00;You know what i mean. Exterminated, fed to Shok.Wav
-2026-01-02 00:00:00;None of us get paid
-2026-01-02 00:00:00;I get to go outside!? Fuck yeah!
-2026-01-02 00:00:00;We grab random sinners off the street and do some light threatening until they give good statements on the Gummy products
-2026-01-02 00:00:00;You got too much dental
-2026-01-02 00:00:00;Mouse is a mouse
-2026-01-02 00:00:00;We don’t spy on people. Its in the terms and conditions on all their devices. Not our fault they don’t read it
-2026-01-02 00:00:00;Guys i fuckin love my job. I get given stickers and gin
-2026-01-02 00:00:00;Lucifer is the peoples common enemy. He’s totally up to something. His Spawn is literally Danny Do-Bad guys
-2026-01-02 00:00:00;Listen. You gotta put important stuff away if you don’t want it stickerfied.
-2026-01-02 00:00:00;I was given new stickers and gin. Thats explanation enough
-2026-01-02 00:00:00;I’m not just “the sticker person”. Im an advocate for office morale, why should we be expected to work day in and day out in an office with no sense of personality? I began my sticker campaign as a way to help bring a sense of belonging into this office. By adding a positive reinforcement system into the office we have found a 40% increase in workplace morale. Don’t you want to earn a sticker for your good work?
-2026-01-02 00:00:00;Zero consequences for me
-2026-01-02 00:00:00;I’m coming for you all
-2026-01-02 00:00:00;He can’t actually stop me. You think i can be contained? I know your face and im gonna get you
-2026-01-04 00:00:00;Yall are so picky! I can’t have stickers, i cant have murder! What do you want from me!?
-2026-01-04 00:00:00;Whatever. Rip Coffee Machine. You were probably sentient but you were cool
-2026-01-04 00:00:00;We probably can’t punch a fish huh. Bummer
-2026-01-04 00:00:00;Ewwww its one of those optimistic things! Get it away from me!
-2026-01-04 00:00:00;Anything is edible if you’re not a wimp
-2026-01-04 00:00:00;….there’s a fish on the payroll Oskar, a fish. An indestructible fish. And we just, hired it
-2026-01-05 00:00:00;It’s Work O’Clock. Time is relative
-2026-01-06 00:00:00;*Slowly scoots away and produces her knife-broom from under the desk*
-2026-01-06 00:00:00;*Billie is currently having a staring contest with the coffee machine while she waits for her drink. The extra 5 shots of espresso are necessary for her mental stability now that the fish is a consistent part of her daily worklife*
-2026-01-08 00:00:00;Yeah yeah i know. Keep all murder in the rooms with laminated floors
-2026-01-08 00:00:00;Now im gonna go do some research into some old ass documents and not have a mental breakdown! Yay! I love my job!
-2026-01-11 00:00:00;Damn fr? You’d think people would dispose of their own bodies, so inconsiderate
-2026-01-13 00:00:00;Break free from the shame and join me in the world of not giving a fuck!
-2026-01-13 00:00:00;A suitable alternative, Mr Doesn’t-Know-My-Last-Name. Never gonna forget that now
-2026-01-13 00:00:00;I would definitely immediately zero in on a Gregory tho. Who tf is named Gregory in hell
-2026-01-13 00:00:00;I did. But I don’t really uh…listen to signage. Or like, anything written. Can’t write me up if I refuse to read
-2026-01-14 00:00:00;Its a sentient fish that harasses us. It has a job here tho so we cant do much about it….
-2026-01-14 00:00:00;There are so many better uses for a mouth…
-2026-01-14 00:00:00;The fish doesn’t know what ethics are…
-2026-01-14 00:00:00;Gummy cannibalism….
-2026-01-16 00:00:00;*Billie arrives in the department with several minor stab wounds but looking extremely smug. Her bag now containing more blackmail from legal*
-2026-01-16 00:00:00;Fighting? Oh no we were just playing knife monopoly, i go to their game nights whenever i have time.
-2026-01-17 00:00:00;Birdy what the actual fuck! Can a bitch not even be dead in peace on my satan….
-2026-01-20 00:00:00;Don’t apologise for my actions, my lack of apology is intentional
-2026-01-20 00:00:00;*She takes several pictures before any attempt to help*
-2026-01-20 00:00:00;Fuck my life
-2026-01-21 00:00:00;Thought you’d have a vendetta against walls after you crashed into so many yesterday~
-2026-01-21 00:00:00;Lightbulbs are expensive, fire is free
-2026-01-21 00:00:00;Aren’t you proud and totally not murderous anymore!
-2026-01-21 00:00:00;Fancy word for crazy with a capital C
-2026-01-22 00:00:00;Ewwww, romance.
-2026-01-22 00:00:00;Hey! My taste in men is perfectly abnormal! *giggles*
-2026-01-22 00:00:00;Uhhhhh. A boyfriend. Not that one? Different one. I’m a busy woman. I get bitches. Are you surprised
-2026-01-22 00:00:00;*Laughs* I know, my greed is sickening
-2026-01-22 00:00:00;*She rolls by on a chair* You’re Queer! *Rolls away again*
-2026-01-22 00:00:00;I hope you fly into a bug zapper
-2026-01-22 00:00:00;He will answer that honestly. We’ve established being crazy is cool
-2026-01-23 00:00:00;Goodnight, Hun. Try not to make out with anybody else on your way home.
-2026-01-23 00:00:00;I don’t think the building would survive if we were both at peak weirdness
-2026-01-23 00:00:00;Idk what constitutes a sacrifice honestly. Birdy did a summoning circle with a pineapple and a finger once
-2026-01-23 00:00:00;Is screams a language?
-2026-01-23 00:00:00;Like…idk it tastes the same as regular cola just…more? Like someone made Cola²….
-2026-01-23 00:00:00;I’m not the one who wanted to open a summoning circle to ask about a car warranty notice
-2026-01-28 00:00:00;Fire is free
-2026-01-28 00:00:00;Always trust the weatherman…
-2026-01-28 00:00:00;True. Nothing can be as bad as Vilk
-2026-01-28 00:00:00;Violence is necessary right now.
-2026-01-28 00:00:00;….nobody died. Mhm….nobody is dead. Didn’t kill anyone! They might be a bit uh…stuck? But not dead
-2026-01-29 00:00:00;No. You’re just as abnormal as the rest of us
-2026-01-29 00:00:00;I think he’s great. Very encouraging of my desire to hunt down the whole BIO department
-2026-01-29 00:00:00;YOUVE DONE SUMMONING BEFORE. WITH THE FUCKIN PINEAPPLE
-2026-01-29 00:00:00;Magic. Let’s just not think about it
-2026-01-30 00:00:00;Its definitely bribery, but its good bribery
-2026-01-30 00:00:00;Idk, not sure i can be friends with Regeneration Virgins. Bad for my image~
-2026-01-30 00:00:00;Is it such a crime to know what my best friends like? Its not bribery, just…informed gifting
-2026-01-30 00:00:00;Lets not question it. You get infinite juice, thats all that matters
-2026-01-30 00:00:00;I don’t have souls. ….i don’t have souls right?
-2026-01-30 00:00:00;I don’t know how soul stuff works! I’m gonna eat yours. Soul snack….
-2026-01-30 00:00:00;Cola scented soul?
-2026-01-30 00:00:00;No? You just smell like normal people
-2026-01-30 00:00:00;Yeah we’ve met. You delivered a bomb to my department
-2026-01-30 00:00:00;He wouldn’t make someone watch snail porn
-2026-01-31 00:00:00;Cardio is important.
-2026-01-31 00:00:00;I kinda took Birdy’s soul, for like 20 minutes….?
-2026-01-31 00:00:00;…do you think i could get a rocket launcher too?
-2026-01-31 00:00:00;Damn….they’re just wrestling on the floor. Lame. And nobody is even dead, this sucks!
+const data = `2026-01-02 00:00:00;Wait you people get acknowledged for your work? And even get rewarded?
+2026-01-02 00:00:00;Vox is so charming. Not like that rat Lucifer (no offense Mouse)
+2026-01-02 00:00:00;I saw him writing a script once. He stared at the wall, made weird faces, started drooling and then started writing. And repeat.
+2026-01-02 00:00:00;Who doesn't Mr Vox spy on?
+2026-01-02 00:00:00;It's always Lucifer's fault. Having a king is so like 18th century
+2026-01-02 00:00:00;Nobody gets redeemed around here, okay? I don't want to cover your part of the job
+2026-01-02 00:00:00;WHO PUT STICKERS ON MY REPORTS
+2026-01-02 00:00:00;I can't read shit
+2026-01-02 00:00:00;You fucked me better, that's what you did. I can't read anything
+2026-01-02 00:00:00;What if I burn down the whole office? There won't be reports to review anymore. Ah but then I would have to fill a report on the burning...
+2026-01-02 00:00:00;Wait... Is this... An answer to my pleas? Am I being noticed?
+2026-01-02 00:00:00;All hail Mr Dante. My new second favorite one here. Only after Mr Vox
+2026-01-02 00:00:00;Look me in the eyes. There is no fear. There is nothing in fact. I feel nothing. You think you can do me harm?
+2026-01-02 00:00:00;I've been working here for three years and today was the first time I've decided to socialize. And I've already made an enemy. I think it's a good start
+2026-01-02 00:00:00;Having a sexy and charming boss boosts up the morale
+2026-01-03 00:00:00;This is usually when the credit's music starts rolling
+2026-01-03 00:00:00;Para pa para pa
+2026-01-04 00:00:00;That's why we have punching bags. Like Ethan
+2026-01-04 00:00:00;Well it's either him or the coffee machine and only one of them is keeping us alive
+2026-01-04 00:00:00;We need a new punching bag
+2026-01-04 00:00:00;No body, no paperwork
+2026-01-04 00:00:00;I don't like this fish. Someone call Shock.wav
+2026-01-05 00:00:00;Glad that today we could have a perfectly nice day without any weird shenanigans
+2026-01-05 00:00:00;Cola
+2026-01-05 00:00:00;WE LOVE YOU TOO MR DANTE
+2026-01-05 00:00:00;The F is this
+2026-01-05 00:00:00;Schnapps? Is that slang? What you youngsters say?
+2026-01-05 00:00:00;I understand half of the words you said
+2026-01-05 00:00:00;I think you just got robbed, Mr Dante
+2026-01-06 00:00:00;Don't worry. We can always find a newbie to shame
+2026-01-06 00:00:00;Keep up that attitude and you will get punched really hard
+2026-01-06 00:00:00;Me? Uh okay. Get ready, Fish! *Punches the Fish softly*
+2026-01-06 00:00:00;We do paperwork around here, not arts and crafts
+2026-01-06 00:00:00;Beauty is just a social standard. What matters is the inside. Maybe we need a window cleaner.
+2026-01-07 00:00:00;In case of fire, make a copy of your documents and jump off a window
+2026-01-07 00:00:00;And how am I supposed to do that?? Put myself between the equipment and the fire? Ask the fire nicely to go away? I am not a fire whisperer
+2026-01-09 00:00:00;Everyone thinks they are the top priority! How can I sort them out by priority when everything is a priority!
+2026-01-14 00:00:00;*gasp* don't be racist, Mr Dante
+2026-01-14 00:00:00;Don't worry, Mr Mak. I'll bring you the finest fish around. *leaves quickly while screaming* FISH WHERE ARE YOU
+2026-01-14 00:00:00;Wait Mr Dante, don't bite any documents, please!
+2026-01-14 00:00:00;Thanks Voxtek we have free dental care
+2026-01-15 00:00:00;*mumbles* hope a bird shits on your head, Dante
+2026-01-15 00:00:00;Yeah! I can do that! And curse Dante while I'm at it!
+2026-01-17 00:00:00;Now back to work! *Goes back to the pineapple and writes in a paper BILLIE COME BACK SUMMONING CIRCLE* I just need an offering... Ah! Stickers!
+2026-01-17 00:00:00;Ugh... Yeah, yeah *They both go next to the pineapple with Billie's face drawn* Uh... What now? Do we need a sacrifice? I could go grab a piece of Dante. There sure are a lot to pick..
+2026-01-17 00:00:00;Uhh. I guess I'll see you in Hell soon
+2026-01-17 00:00:00;*grabs Dante's finger* And you... Are going to your place *Goes to the trashcan and throws the finger* haha loser
+2026-01-18 00:00:00;What's a pineapple. *stands in front of the pineapple trying to cover it*
+2026-01-18 00:00:00;Bye, Oskar! Have fun and don't die you too!
+2026-01-18 00:00:00;Can't you read the sign!? *points at the sign that says DON'T OPEN DEAD INSIDE*
+2026-01-20 00:00:00;Uggghh.. you two are just the same. Acting all tough like I'm a lone wolf. I'm better by myself. But then you are all like I'm so sad. Life sucks.
+2026-01-20 00:00:00;*pats Billie on her back* As your really good friend... I'll... Support you?  With whatever you want to do. If that's what you like... Which I won't judge! Much.
+2026-01-20 00:00:00;Fuck? Define fuck
+2026-01-20 00:00:00;RUN OSKAR, SAVE YOURSELF
+2026-01-20 00:00:00;BILLIE CONTROL YOUR FERAL BOYFRIEND
+2026-01-20 00:00:00;Girls night. Buying guns. Talking about boys. That stuff
+2026-01-20 00:00:00;Yeah. Guns are for losers... And Billie
+2026-01-20 00:00:00;Billie, believe me. I've seen like five different Dantes in the spawn of ten minutes
+2026-01-20 00:00:00;Hopefully the boss found the window and jumped
+2026-01-20 00:00:00;I'm not signing shit
+2026-01-21 00:00:00;Uh.. that's... That's good.. I mean, it's been a wild shitty week..but... It can only get better, right? ... Right?
+2026-01-21 00:00:00;I have eyes
+2026-01-22 00:00:00;'An ancient demon that doesn't know that tic-tac-toe is a two player game'
+2026-01-22 00:00:00;Uh.. do you have a Dante doing shit detector now?
+2026-01-24 00:00:00;I like this new Dante better than the last. He is weirder but hasn't killed anyone yet
+2026-01-24 00:00:00;Best juice in the market! Trust us with your juice!
+2026-01-25 00:00:00;*still sleeping* go, my Oskar army...
+2026-01-28 00:00:00;GIVE GIVE GIVE GIVE
+2026-01-28 00:00:00;Wow Oskar. You got a Mystery Box. That's cool. It's... Not a bomb, right?
+2026-01-28 00:00:00;You stupid flying rat!! You brought a bomb here!!
+2026-01-28 00:00:00;I'LL FRY YOU ALIVE, BIRD MAN
+2026-01-28 00:00:00;Your whole existence is absurd!!
+2026-01-28 00:00:00;... They call me Birdy around here. Which sounds stupid telling that to an actual bird
+2026-01-28 00:00:00;HOW MANY TIMES HAVE YOU DIED
+2026-01-28 00:00:00;HE IS A BIRD. HE DOESN'T HAVE RIGHTS
+2026-01-29 00:00:00;People tend to blow up
+2026-01-29 00:00:00;He had to have done something really fucked up to become a bird
+2026-01-29 00:00:00;It's not that expensive??? 666 with our employee discount
+2026-01-30 00:00:00;She called us regeneration virgins. That's hard to forgive
+2026-01-30 00:00:00;*starts running around the office* I'M ON FIRE *stops suddenly* Oh right. I'm okay
+2026-01-30 00:00:00;What's next on the list? Overthrow Lucifer?
+2026-01-30 00:00:00;WHY ARE YOU CASUALLY DRAWING SHIT
+2026-01-30 00:00:00;If you want a dog, you could ask your boyfriend to turn into one
+2026-01-31 00:00:00;IS THAT A FUCKING ROCKET LAUNCHER
+2026-02-01 00:00:00;Ew! They are being romantic!
+2026-02-01 00:00:00;Welp, good luck with your playdate with that psychopathic kid
+2026-02-03 00:00:00;Remember: a raccoon can't steal your car because they can't reach the pedals. A locked door is nothing to them
+2026-02-03 00:00:00;I got distracted because I didn't expect a raccoon to kick someone in the face
+2026-02-03 00:00:00;Yep. Denial is the best you can do being a bird
+2026-02-04 00:00:00;"*takes her phone out and searches something* ""How to write a resignation letter"""
+2026-02-04 00:00:00;Yeah, I'm not buying this power of love and friendship thing
+2026-02-04 00:00:00;I'LL GO AFTER YOUR KNEECAPS
+2026-02-05 00:00:00;You don't have a nose, boss. Why do you care about cocaine?
+2026-02-06 00:00:00;Hope this doesn't awake something in me
+2026-02-07 00:00:00;... Rip, Billie's awesome gun
+2026-02-07 00:00:00;This place is not that bad if you ignore.... 99% of everything that happens
+2026-02-07 00:00:00;Maybe the universe is not ready for you to get together with another woman
+2026-02-07 00:00:00;I'm a killing machine now. I need blood to satiate my hunger
+2026-02-07 00:00:00;Yeah, we already knew you were a clown. Don't brag that much
+2026-02-08 00:00:00;Your face is not fancy either. And look at us all suffering
+2026-02-08 00:00:00;*to Elle* if you see a bird, sic them
+2026-02-09 00:00:00;Why? Vox is the easiest one. Just stick a photo of the Radio Demon on a roomba and he will be entertained
+2026-02-09 00:00:00;She's so.. so... Blaaaa and paaa and you are like woaaahh
+2026-02-09 00:00:00;Last time you were nice to someone, several people died so..
+2026-02-09 00:00:00;I swear to Satan I'll... That, that and that
+2026-02-09 00:00:00;Once upon a time, Dante the asshole revealed he was a prick and people died. Then he died too and everything was good. The End
+2026-02-09 00:00:00;*Birdy is having a staring contest against the plant*
+2026-02-09 00:00:00;*Birdy suddenly is on the other side of the room trying to blend in with a plant* psss Billie! Join me being a plant
+2026-02-09 00:00:00;Just another traumatizing event that I'm going to block off my memory
+2026-02-10 00:00:00;If it were Cola I would have forgiven you.. But Pepsi?? Sorry, but this is over
+2026-02-10 00:00:00;*looks at all the confetti* ...I'm not cleaning that
+2026-02-10 00:00:00;They were floooooo and broooooom
+2026-02-10 00:00:00;...I actually wanted to do some justified arson
+2026-02-10 00:00:00;arson arson arson arson
+2026-02-10 00:00:00;*flashbacks from the war*
+2026-02-10 00:00:00;Not on my documents, please
+2026-02-11 00:00:00;*panics and takes off her jacket and hands it to her* HERE. BLOOD MUST BE INSIDE, NOT OUTSIDE
+2026-02-11 00:00:00;YOU. NOSELESS GUY. LEAD THE WAY
+2026-02-11 00:00:00;You just need to sell your soul to an Italian demon
+2026-02-11 00:00:00;What??? I'm the one who always asks to be killed!! Get in line!
+2026-02-12 00:00:00;Yes! I was having a pretty good time actually *She was lying like a bad liar*
+2026-02-12 00:00:00;*pouts* I don't want to sleep again. Drinking the sandwich
+2026-02-13 00:00:00;At least I don't need a dictionary when I order my leaf water
+2026-02-13 00:00:00;I still think I'm forgetting something important... OH MY SATAN I GOT DRUGGED TODAY
+2026-02-16 00:00:00;That's what happens when you lick everything around you
+2026-02-16 00:00:00;Cool. Double suicide. Perfect for couples
+2026-02-17 00:00:00;I can't recall ever seeing a plant be fat
+2026-02-18 00:00:00;"Did you say ""Lol"" out loud?"
+2026-02-19 00:00:00;A window is a door if you think hard enough
+2026-02-19 00:00:00;I was already depressed. I depressed myself
+2026-02-21 00:00:00;And helping people to kill themselves is the best you thought??
+2026-02-22 00:00:00;Damn, Vera. You can't hate people just because they are french
+2026-02-22 00:00:00;*topic changed successfully*
+2026-02-22 00:00:00;If you were a bird... I will... Use eternity... To learn to love you...
+2026-02-24 00:00:00;.. this Amanda is taking her sweet time. She is as fast as Internet Explorer
+2026-02-24 00:00:00;I always preferred Windows 7
+2026-02-26 00:00:00;So... Mackerel?
+2026-02-27 00:00:00;You are friends with a bird, Oskar?? I thought you had standard
 `.trimEnd();
 
 function csvToArray(csv) {
